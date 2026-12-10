@@ -1,8 +1,8 @@
 # Generado por publicar.yml de webcafeina/Apolo desde empaquetado/homebrew/ (ADR 0026).
 # No se edita aquí: se cambia la plantilla en Apolo.
 cask "apolo" do
-  version "1.1.3"
-  sha256 "90cce22b5d6ec9dd29d649dbae141fe973fe7ea640c39e4f55bd50c1b69a0cad"
+  version "1.1.4"
+  sha256 "1cdea37294f53c47e6bd05ed52279b772b9b4964a8217bfeefd02b70a2968ef2"
 
   url "https://github.com/webcafeina/Apolo/releases/download/v#{version}/Apolo_#{version}_universal.dmg"
   name "Apolo"
