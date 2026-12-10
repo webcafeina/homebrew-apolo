@@ -3,7 +3,7 @@
 class Apolo < Formula
   desc "Image optimizer CLI and MCP server: lighter images, just as good"
   homepage "https://apolo.webcafeina.com/"
-  version "1.1.4"
+  version "1.1.5"
   license "GPL-3.0-only"
 
   livecheck do
@@ -16,18 +16,18 @@ class Apolo < Formula
   # la prueba del tap lo instala de verdad en macOS y Linux.
 
   on_macos do
-    url "https://github.com/webcafeina/Apolo/releases/download/v1.1.4/apolo-cli-1.1.4-macos-universal.tar.gz"
-    sha256 "55b608c34f28e61025cf53ee94566c7482cd8f7198cdbb24851e8d98bd650a3c"
+    url "https://github.com/webcafeina/Apolo/releases/download/v1.1.5/apolo-cli-1.1.5-macos-universal.tar.gz"
+    sha256 "7341f2df5ac6b2f03a566d456fc8a41c008a609af9edf92b2e34bbd61695e285"
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/webcafeina/Apolo/releases/download/v1.1.4/apolo-cli-1.1.4-linux-amd64.tar.gz"
-      sha256 "ca094d6fbaf48f7903ab2d949a048bf8c9853ecdae861bd1eba233be7b30b732"
+      url "https://github.com/webcafeina/Apolo/releases/download/v1.1.5/apolo-cli-1.1.5-linux-amd64.tar.gz"
+      sha256 "3e241c7ac7603db1088b530d66cb02d072e15a53d19d8cc86645a16ba9ef6642"
     end
     on_arm do
-      url "https://github.com/webcafeina/Apolo/releases/download/v1.1.4/apolo-cli-1.1.4-linux-arm64.tar.gz"
-      sha256 "51ca0230b0a98498b0b272f69ae9cd6be05a4114f02a0df86aa8f87c47b306e9"
+      url "https://github.com/webcafeina/Apolo/releases/download/v1.1.5/apolo-cli-1.1.5-linux-arm64.tar.gz"
+      sha256 "cc118acacf72dd0df9a5f6450b9ecad97bcf6b9a086fcbf08c8a0fe645e15d97"
     end
   end
 
